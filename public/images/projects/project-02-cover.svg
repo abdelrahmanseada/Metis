@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E3554" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="#071529"/>
+  <rect width="1200" height="750" fill="url(#grid)" opacity="0.65"/>
+  <!-- Connecting topology paths -->
+  <path d="M600 175 L600 280" stroke="#2EC4B6" stroke-width="2.5"/>
+  <path d="M600 280 L300 390 M600 280 L600 390 M600 280 L900 390" stroke="#2A4E7A" stroke-width="2.5"/>
+  <path d="M300 450 L210 565 M300 450 L390 565" stroke="#1E3A5F" stroke-width="2"/>
+  <path d="M600 450 L510 565 M600 450 L690 565" stroke="#1E3A5F" stroke-width="2"/>
+  <path d="M900 450 L810 565 M900 450 L990 565" stroke="#1E3A5F" stroke-width="2"/>
+  <!-- Floor band guides -->
+  <line x1="120" y1="535" x2="1080" y2="535" stroke="#173052" stroke-dasharray="6 8"/>
+  <line x1="120" y1="360" x2="1080" y2="360" stroke="#173052" stroke-dasharray="6 8"/>
+  <!-- Dual-WAN / Firewall -->
+  <rect x="490" y="106" width="220" height="72" rx="12" fill="#0E223D" stroke="#2EC4B6" stroke-width="2"/>
+  <rect x="524" y="132" width="104" height="10" rx="3" fill="#E6F4F3"/>
+  <rect x="524" y="150" width="64" height="8" rx="3" fill="#2EC4B6" opacity="0.8"/>
+  <circle cx="676" cy="142" r="10" fill="#0D7C7B"/>
+  <!-- Core Switch -->
+  <rect x="456" y="250" width="288" height="62" rx="10" fill="#132B4C" stroke="#355F94" stroke-width="1.5"/>
+  <g fill="#2EC4B6">
+    <rect x="488" y="274" width="18" height="14" rx="2"/>
+    <rect x="516" y="274" width="18" height="14" rx="2"/>
+    <rect x="544" y="274" width="18" height="14" rx="2"/>
+    <rect x="572" y="274" width="18" height="14" rx="2"/>
+  </g>
+  <g fill="#26436A">
+    <rect x="614" y="274" width="18" height="14" rx="2"/>
+    <rect x="642" y="274" width="18" height="14" rx="2"/>
+    <rect x="670" y="274" width="18" height="14" rx="2"/>
+    <rect x="698" y="274" width="18" height="14" rx="2"/>
+  </g>
+  <!-- Distribution VLAN Switches -->
+  <g>
+    <rect x="210" y="390" width="180" height="64" rx="10" fill="#0E223D" stroke="#26436A" stroke-width="1.5"/>
+    <rect x="234" y="410" width="76" height="8" rx="3" fill="#9FB0C7"/>
+    <rect x="234" y="428" width="52" height="8" rx="3" fill="#2EC4B6"/>
+
+    <rect x="510" y="390" width="180" height="64" rx="10" fill="#0E223D" stroke="#26436A" stroke-width="1.5"/>
+    <rect x="534" y="410" width="76" height="8" rx="3" fill="#9FB0C7"/>
+    <rect x="534" y="428" width="52" height="8" rx="3" fill="#2EC4B6"/>
+
+    <rect x="810" y="390" width="180" height="64" rx="10" fill="#0E223D" stroke="#26436A" stroke-width="1.5"/>
+    <rect x="834" y="410" width="76" height="8" rx="3" fill="#9FB0C7"/>
+    <rect x="834" y="428" width="52" height="8" rx="3" fill="#2EC4B6"/>
+  </g>
+  <!-- Access nodes / Wi-Fi rings -->
+  <g>
+    <circle cx="210" cy="590" r="38" stroke="#2EC4B6" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="210" cy="590" r="22" fill="#0E223D" stroke="#2EC4B6" stroke-width="1.5"/>
+    <circle cx="210" cy="590" r="5" fill="#2EC4B6"/>
+
+    <rect x="364" y="566" width="52" height="48" rx="8" fill="#0E223D" stroke="#2A4E7A" stroke-width="1.5"/>
+    <rect x="378" y="582" width="24" height="16" rx="2" fill="#26436A"/>
+
+    <circle cx="510" cy="590" r="38" stroke="#2EC4B6" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="510" cy="590" r="22" fill="#0E223D" stroke="#2EC4B6" stroke-width="1.5"/>
+    <circle cx="510" cy="590" r="5" fill="#2EC4B6"/>
+
+    <rect x="664" y="566" width="52" height="48" rx="8" fill="#0E223D" stroke="#2A4E7A" stroke-width="1.5"/>
+    <rect x="678" y="582" width="24" height="16" rx="2" fill="#26436A"/>
+
+    <circle cx="810" cy="590" r="38" stroke="#2EC4B6" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="810" cy="590" r="22" fill="#0E223D" stroke="#2EC4B6" stroke-width="1.5"/>
+    <circle cx="810" cy="590" r="5" fill="#2EC4B6"/>
+
+    <rect x="964" y="566" width="52" height="48" rx="8" fill="#0E223D" stroke="#2A4E7A" stroke-width="1.5"/>
+    <rect x="978" y="582" width="24" height="16" rx="2" fill="#26436A"/>
+  </g>
+  <!-- Labels -->
+  <text x="120" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4E739E" letter-spacing="1.2">DISTRIBUTION · VLAN SEGMENTED</text>
+  <text x="120" y="520" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4E739E" letter-spacing="1.2">ACCESS LAYER · WI-FI &amp; ENDPOINTS</text>
+  <rect x="44" y="34" width="204" height="32" rx="6" fill="#0E223D" stroke="#2EC4B6" stroke-width="1"/>
+  <text x="62" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#2EC4B6" letter-spacing="1.4">PLACEHOLDER · IT 02</text>
+</svg>

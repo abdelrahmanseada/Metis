@@ -1,0 +1,19 @@
+import React from "react";
+
+interface ContainerProps {
+  children: React.ReactNode;
+  className?: string;
+  as?: "div" | "section" | "main" | "header" | "footer";
+}
+
+export function Container({
+  children,
+  className = "",
+  as: Component = "div",
+}: ContainerProps) {
+  return (
+    <Component className={`mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10 ${className}`}>
+      {children}
+    </Component>
+  );
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <rect width="1200" height="750" fill="#071529"/>
+  <rect x="96" y="110" width="1008" height="530" rx="14" fill="#0E223D" stroke="#26436A" stroke-width="1.5"/>
+  <!-- Layered architecture bands -->
+  <rect x="160" y="176" width="880" height="96" rx="10" fill="#132B4C" stroke="#2EC4B6" stroke-width="1.5"/>
+  <rect x="196" y="206" width="180" height="12" rx="4" fill="#2EC4B6"/>
+  <rect x="196" y="232" width="320" height="10" rx="3" fill="#26436A"/>
+  <rect x="160" y="308" width="880" height="120" rx="10" fill="#0B1B33" stroke="#26436A"/>
+  <rect x="196" y="336" width="240" height="64" rx="8" fill="#132B4C"/>
+  <rect x="480" y="336" width="240" height="64" rx="8" fill="#132B4C"/>
+  <rect x="764" y="336" width="240" height="64" rx="8" fill="#132B4C"/>
+  <rect x="160" y="464" width="880" height="114" rx="10" fill="#0B1B33" stroke="#26436A"/>
+  <rect x="196" y="496" width="390" height="50" rx="8" fill="#132B4C"/>
+  <rect x="614" y="496" width="390" height="50" rx="8" fill="#132B4C"/>
+  <!-- Vertical connectors -->
+  <path d="M316 272 L316 336 M600 272 L600 336 M884 272 L884 336" stroke="#2EC4B6" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M390 400 L390 496 M810 400 L810 496" stroke="#355F94" stroke-width="2"/>
+  <rect x="44" y="34" width="248" height="32" rx="6" fill="#0E223D" stroke="#2EC4B6" stroke-width="1"/>
+  <text x="62" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#2EC4B6" letter-spacing="1.4">PLACEHOLDER · GALLERY VIEW B</text>
+</svg>
