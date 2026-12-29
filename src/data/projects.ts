@@ -132,10 +132,10 @@ export const projects: ProjectItem[] = [
       "Local-first bilingual (EN/AR RTL) web app for tracking WE and Vodafone Egypt lines—monitoring quotas, burn rates, renewals, bills, payments, and encrypted portal credentials.",
     tags: ["React 19", "Express", "SQLite", "Playwright"],
     thumbnail: {
-      src: "/images/projects/line-manager-cover.svg",
-      alt: "Illustrative schematic of the Line Manager dashboard showing WE and Vodafone quota tracking and needs-attention alerts",
+      src: "/images/projects/line-manager-analytics.jpg",
+      alt: "Line Manager dashboard showing top consumers chart, usage trend graph, and line filter controls",
       caption:
-        "Illustrative schematic — replace with a live app screenshot when desired.",
+        "Top consumers breakdown, usage trend chart, and line filters in Line Manager.",
     },
     overview:
       "Line Manager is a local-only web application bound strictly to 127.0.0.1 for tracking telecom lines from WE (Telecom Egypt) and Vodafone Egypt. It tracks quota and usage, prepaid credit, postpaid bills, renewals, payment history, and optional portal refreshes in both English and Arabic (RTL) with Africa/Cairo timezone and EGP formatting.",
@@ -162,19 +162,14 @@ export const projects: ProjectItem[] = [
     ],
     gallery: [
       {
-        src: "/images/projects/line-manager-cover.svg",
-        alt: "Illustrative schematic of Line Manager dashboard cards, burn-rate chart, and alert queue",
-        caption: "Illustrative schematic of the dashboard layout and urgency indicators.",
+        src: "/images/projects/line-manager-analytics.jpg",
+        alt: "Line Manager dashboard displaying Top consumers quota bars, Usage trend area chart, and search/filter controls",
+        caption: "Top consumers bar chart, Usage trend graph, and filterable dashboard controls.",
       },
       {
-        src: "/images/projects/gallery-detail-a.svg",
-        alt: "Placeholder diagram representing workflow steps for usage updates and alerts",
-        caption: "Illustrative schematic — replace with screenshot of usage paste parser.",
-      },
-      {
-        src: "/images/projects/gallery-detail-b.svg",
-        alt: "Placeholder diagram representing layered vault and local-only server security",
-        caption: "Illustrative schematic — replace with screenshot of settings or vault view.",
+        src: "/images/projects/line-manager-table.jpg",
+        alt: "Line Manager lines table showing WE and Vodafone badges, quota progress bars, renewal countdowns, credit balances, portal status, urgency pills, and quick actions",
+        caption: "Lines table with WE & Vodafone badges, burn-rate estimates, urgency status, and quick actions.",
       },
     ],
     results: [

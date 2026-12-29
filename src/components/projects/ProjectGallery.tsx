@@ -30,7 +30,11 @@ export function ProjectGallery({ images }: { images: ProjectImage[] }) {
 
   return (
     <div>
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div
+        className={`grid gap-5 sm:grid-cols-2 ${
+          images.length >= 3 ? "lg:grid-cols-3" : ""
+        }`}
+      >
         {images.map((image, index) => (
           <button
             key={`${image.src}-${index}`}
