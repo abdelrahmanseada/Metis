@@ -8,6 +8,8 @@ import { Container } from "@/components/ui/Container";
 import { ProjectGallery } from "@/components/projects/ProjectGallery";
 import { CtaBand } from "@/components/ui/CtaBand";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));
 }
