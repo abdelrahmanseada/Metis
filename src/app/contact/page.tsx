@@ -1,9 +1,8 @@
-import React, { Suspense } from "react";
+import React from "react";
 import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Phone, User } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { Container } from "@/components/ui/Container";
-import { ContactForm } from "@/components/contact/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -120,15 +119,28 @@ export default function ContactPage() {
 
             {/* Form column */}
             <div className="lg:col-span-8">
-              <Suspense
-                fallback={
-                  <div className="rounded-2xl border border-line bg-surface p-8 text-sm text-ink-muted">
-                    Loading inquiry form…
-                  </div>
-                }
-              >
-                <ContactForm />
-              </Suspense>
+              <div className="rounded-2xl border border-line bg-surface p-6 sm:p-8">
+                <h2 className="text-2xl font-semibold text-ink">Send us a message</h2>
+                <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+                  Tell us about your project or IT problem on WhatsApp or by email.
+                </p>
+                <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                  <a
+                    href={`https://wa.me/${siteConfig.contact.phoneHref.replace(/\D/g, "")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex justify-center rounded-lg bg-navy px-5 py-3 text-sm font-semibold text-navy-contrast transition-colors hover:bg-accent hover:text-accent-contrast"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                  <a
+                    href={siteConfig.contact.emailHref}
+                    className="inline-flex justify-center rounded-lg border border-line px-5 py-3 text-sm font-semibold text-ink transition-colors hover:text-accent"
+                  >
+                    Send an email
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </Container>
