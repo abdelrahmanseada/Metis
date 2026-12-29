@@ -55,10 +55,10 @@ export const projects: ProjectItem[] = [
       "Full-stack platform for managing employee records, printing tamper-resistant CR80 ID cards with vector QR codes, and verifying live status from any smartphone camera.",
     tags: ["Next.js", "PostgreSQL", "Docker", "Security"],
     thumbnail: {
-      src: "/images/projects/tawthiq-dashboard.png",
-      alt: "Tawthiq admin dashboard showing active employees, active cards, expiring alerts, and scan activity",
+      src: "/images/projects/tawthiq-dashboard.jpg",
+      alt: "Tawthiq admin dashboard showing 463 active employees, 463 active cards, 24-hour scan totals, and scans over time chart",
       caption:
-        "Tawthiq administration dashboard (screenshot from the repository).",
+        "Tawthiq live dashboard showing workforce count, active cards, and scan activity.",
     },
     overview:
       "Tawthiq is a full-stack workforce identity, ID card printing, and real-time QR verification platform. Administrators manage employees individually or through Excel/CSV bulk imports, issue CR80 ID cards with vector QR codes, and allow anyone to verify an employee’s current status instantly by scanning the card with a standard phone camera—no mobile app or login required.",
@@ -85,19 +85,29 @@ export const projects: ProjectItem[] = [
     ],
     gallery: [
       {
-        src: "/images/projects/tawthiq-dashboard.png",
-        alt: "Tawthiq dashboard view showing active employees, cards, scan activity chart, and expiring-soon list",
-        caption: "Dashboard overview with KPI cards, expiring-soon alerts, and scan tracking.",
+        src: "/images/projects/tawthiq-dashboard.jpg",
+        alt: "Tawthiq dashboard view showing 463 active employees, 463 active cards, 24-hour scans, and scans over time chart",
+        caption: "Dashboard overview with live KPI cards and valid/invalid scan activity.",
+      },
+      {
+        src: "/images/projects/tawthiq-employees.jpg",
+        alt: "Tawthiq employees directory with search, filters, bulk actions, departments, and card status (employee names blurred)",
+        caption: "Employees directory with search, filters, and bulk lifecycle actions (names blurred).",
       },
       {
         src: "/images/projects/tawthiq-cards.png",
-        alt: "Tawthiq ID cards screen showing employee selection, live CR80 card preview, and print output formats",
-        caption: "CR80 ID card builder with live front/back preview and print-ready export options.",
+        alt: "Tawthiq ID cards screen showing employee selection, front/back print toggles, and PDF download (employee names blurred)",
+        caption: "ID cards print screen with front/back options and on-demand PDF export (names blurred).",
       },
       {
-        src: "/images/projects/tawthiq-admins.png",
-        alt: "Tawthiq administrators screen showing role-based access control and administrator creation",
-        caption: "Administrator role management supporting Owner, Admin, and Viewer access levels.",
+        src: "/images/projects/tawthiq-scan-log.jpg",
+        alt: "Tawthiq scan log listing valid verification requests with timestamps, token prefixes, and hashed IPs (employee names blurred)",
+        caption: "Verification scan log with result badges, token prefixes, and hashed IPs (names blurred).",
+      },
+      {
+        src: "/images/projects/tawthiq-invalid-scans.png",
+        alt: "Tawthiq recent invalid scans panel alongside expiring-soon cards status (employee names blurred)",
+        caption: "Recent invalid scans monitoring panel on the dashboard (names blurred).",
       },
     ],
     results: [
